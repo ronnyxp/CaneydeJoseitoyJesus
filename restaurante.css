@@ -581,18 +581,13 @@ border: 3px solid rgb(243, 135, 26);
 
 .libro {
   position: relative;
-  width: min(90vw 360px);
+  width:360px;
   height: 500px;
   transform-style: preserve-3d;
   transition: transform 0.8s ease;
 }
 
-@media (min-width: 768){
 
-.libro{
-width: 720px;
- }
-}
 
 #hoja-1:checked ~ .libro { transform: translateX(170px); }
 #hoja-9:checked ~ .libro { transform: translateX(340px); }
