@@ -581,7 +581,7 @@ border: 3px solid rgb(243, 135, 26);
 
 .libro {
   position: relative;
-  width:360px;
+  width: 360px;
   height: 500px;
   transform-style: preserve-3d;
   transition: transform 0.8s ease;
